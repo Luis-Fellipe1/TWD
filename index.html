@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Walking Dead  Combata os Mortos Tema os Vivos</title>
+  <meta name="description" content="Site tributo à série The Walking Dead: sinopse, ficha técnica, elenco e curiosidades sobre a saga de sobrevivência no apocalipse zumbi." />
+  <meta name="theme-color" content="#0d0f0c" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rye&family=Special+Elite&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Horda de zumbis animada no fundo (canvas) -->
+  <canvas class="horde" aria-hidden="true"></canvas>
+
+  <!-- Textura halftone de fundo (fixa) -->
+  <div class="halftone" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- Brilho que segue o cursor -->
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Menu fixo -->
+  <header class="topbar">
+    <a href="#hero" class="brand">TWD</a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#sinopse">Sinopse</a>
+      <a href="#ficha">Ficha Técnica</a>
+      <a href="#elenco">Elenco</a>
+      <a href="#curiosidades">Curiosidades</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="hero-inner">
+        <p class="kicker reveal">AMC · 2010/2022 · 11 temporadas</p>
+        <img
+          class="hero-logo reveal"
+          src="https://upload.wikimedia.org/wikipedia/commons/e/ef/The_Walking_Dead_2010_logo.svg"
+          alt="Logotipo oficial de The Walking Dead"
+        />
+        <h1 class="hero-title reveal">Combata os mortos.<br /><span class="blood">Tema os vivos.</span></h1>
+        <p class="hero-sub reveal">
+          Um mundo tomado por mortos-vivos. Onde a verdadeira ameaça não caminha
+          arrastando os pés, ela ainda respira.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#sinopse" class="btn btn-blood">Entrar no apocalipse</a>
+          <a href="#elenco" class="btn btn-ghost">Conhecer o elenco</a>
+        </div>
+        <figure class="hero-poster reveal">
+          <img src="/thewalkingdead.avif" alt="Capa oficial da série The Walking Dead" />
+          <figcaption>Capa oficial · The Walking Dead</figcaption>
+        </figure>
+      </div>
+      <div class="scroll-hint" aria-hidden="true">↓ role para sobreviver</div>
+    </section>
+
+    <!-- SINOPSE -->
+    <section id="sinopse" class="section">
+      <div class="section-head reveal">
+        <span class="tag">A História</span>
+        <h2>Sinopse</h2>
+      </div>
+      <div class="prose reveal">
+        <p>
+          O policial <strong>Rick Grimes</strong> desperta de um coma e encontra o
+          mundo irreconhecível: a civilização ruiu e os mortos voltaram a andar. Eles
+          são os <em>"walkers"</em> criaturas atraídas por som e cheiro, cuja única
+          fome é a carne dos vivos. Qualquer um que morre, por qualquer causa, se
+          transforma. Não há cura. Não há refúgio permanente.
+        </p>
+        <p>
+          Em busca da família, Rick assume a liderança de um grupo de sobreviventes na
+          região de Atlanta. Ao longo de onze temporadas, a saga revela que os zumbis
+          são apenas o cenário: o verdadeiro conflito nasce entre os humanos, nas
+          escolhas morais, nas comunidades rivais e nos líderes dispostos a tudo para
+          sobreviver. Do Governador a Negan, é a natureza humana, e não o apocalipse,
+          que assombra cada episódio.
+        </p>
+      </div>
+    </section>
+
+    <!-- FICHA TÉCNICA -->
+    <section id="ficha" class="section">
+      <div class="section-head reveal">
+        <span class="tag"> Os Números</span>
+        <h2>Ficha Técnica</h2>
+      </div>
+      <div class="specs">
+        <div class="spec reveal">
+          <span class="spec-label">Criação / Desenvolvimento</span>
+          <span class="spec-value">Frank Darabont</span>
+          <span class="spec-note">baseado nos quadrinhos de Robert Kirkman, Tony Moore e Charlie Adlard</span>
+        </div>
+        <div class="spec reveal">
+          <span class="spec-label">Direção &amp; Showrunners</span>
+          <span class="spec-value">Darabont · Mazzara · Gimple · Kang</span>
+          <span class="spec-note">direção recorrente de Greg Nicotero (35 episódios)</span>
+        </div>
+        <div class="spec reveal">
+          <span class="spec-label">Elenco principal</span>
+          <span class="spec-value">Andrew Lincoln, Norman Reedus, Melissa McBride, Danai Gurira, Jeffrey Dean Morgan</span>
+          <span class="spec-note">um dos maiores elencos rotativos da TV a cabo</span>
+        </div>
+        <div class="spec reveal">
+          <span class="spec-label">Duração</span>
+          <span class="spec-value">41 – 67 min / episódio</span>
+          <span class="spec-note">177 episódios em 11 temporadas</span>
+        </div>
+        <div class="spec reveal">
+          <span class="spec-label">Orçamento</span>
+          <span class="spec-value">≈ US$ 3,4 milhões / episódio</span>
+          <span class="spec-note">na 1ª temporada, entre os mais altos da TV a cabo à época</span>
+        </div>
+        <div class="spec reveal">
+          <span class="spec-label">Estreia · Encerramento</span>
+          <span class="spec-value">31/10/2010 — 20/11/2022</span>
+          <span class="spec-note">exibida pela AMC, gravada em Senoia, Geórgia</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ELENCO -->
+    <section id="elenco" class="section">
+      <div class="section-head reveal">
+        <span class="tag">Os Sobreviventes</span>
+        <h2>Elenco</h2>
+      </div>
+      <div class="cast">
+        <article class="card reveal">
+          <div class="card-photo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/f8/Andrew_Lincoln_2013.jpg" alt="Retrato do ator Andrew Lincoln" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Andrew Lincoln</h3>
+            <p class="role">Rick Grimes</p>
+            <p class="bio">O ex-xerife que lidera o grupo desde o primeiro episódio até se tornar o coração moral da série.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-photo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Norman_Reedus_by_Gage_Skidmore_3.jpg" alt="Retrato do ator Norman Reedus" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Norman Reedus</h3>
+            <p class="role">Daryl Dixon</p>
+            <p class="bio">Caçador solitário e leal, personagem criado para a série que virou favorito absoluto dos fãs.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-photo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Melissa_McBride_by_Gage_Skidmore_2.jpg" alt="Retrato da atriz Melissa McBride" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Melissa McBride</h3>
+            <p class="role">Carol Peletier</p>
+            <p class="bio">De dona de casa acuada a uma das sobreviventes mais implacáveis e estratégicas do grupo.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-photo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Danai_Gurira_by_Gage_Skidmore.jpg" alt="Retrato da atriz Danai Gurira" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Danai Gurira</h3>
+            <p class="role">Michonne</p>
+            <p class="bio">A guerreira da katana que corta walkers em silêncio e se torna parceira de Rick.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-photo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/86/Jeffrey_Dean_Morgan_by_Gage_Skidmore.jpg" alt="Retrato do ator Jeffrey Dean Morgan" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Jeffrey Dean Morgan</h3>
+            <p class="role">Negan</p>
+            <p class="bio">O tirânico líder dos Salvadores e sua taco Lucille. O vilão que redefiniu a série.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-photo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/35/Lauren_Cohan_by_Gage_Skidmore_4.jpg" alt="Retrato da atriz Lauren Cohan" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Lauren Cohan</h3>
+            <p class="role">Maggie Greene</p>
+            <p class="bio">Da fazenda dos Greene à liderança de Hilltop, uma das vozes mais firmes da resistência.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CURIOSIDADES -->
+    <section id="curiosidades" class="section">
+      <div class="section-head reveal">
+        <span class="tag">Nos Bastidores</span>
+        <h2>Curiosidades</h2>
+      </div>
+      <ul class="trivia">
+        <li class="reveal">
+          <p><strong>A palavra "zumbi" nunca é dita.</strong> No universo da série eles são sempre chamados de "walkers", "roamers", "biters", nunca zumbis.</p>
+        </li>
+        <li class="reveal">
+          <p><strong>Daryl e Merle Dixon não existem nos quadrinhos.</strong> Foram criados para a TV, dando à produção liberdade para surpreender até os leitores.</p>
+        </li>
+        <li class="reveal">
+          <p><strong>"Escola de zumbi".</strong> Cada figurante passava por treinamento com Greg Nicotero para aprender a se mover como um walker, divididos em três níveis de maquiagem.</p>
+        </li>
+        <li class="reveal">
+          <p><strong>Recorde na TV a cabo.</strong> A estreia da 5ª temporada teve 17,3 milhões de espectadores, o episódio mais assistido da história da TV a cabo.</p>
+        </li>
+        <li class="reveal">
+          <p><strong>Rodada na Geórgia.</strong> A maior parte foi filmada em Senoia e arredores, em Riverwood Studios, aproveitando incentivos fiscais do estado.</p>
+        </li>
+        <li class="reveal">
+          <p><strong>Um império de spin-offs.</strong> Fear the Walking Dead, World Beyond, Dead City, Daryl Dixon e The Ones Who Live expandiram a franquia por anos.</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- CONTATO / REDES -->
+ <section id="contato" class="section contact">
+  <div class="section-head reveal">
+    <span class="tag">Nossa equipe</span>
+    <h2>Conheça nossos desenvolvedores</h2>
+  </div>
+
+  <div class="contact-grid reveal">
+    <div>
+      <h3>Desenvolvedores</h3>
+      <p>
+        Conheça a equipe responsável pelo desenvolvimento deste projeto.
+      </p>
+    </div>
+
+    <div class="socials">
+      <p class="contact-line">Luis Fellipe</p>
+      <p class="contact-line">Anderson</p>
+      <p class="contact-line">Erick Melo</p>
+      <p class="contact-line">Emilly</p>
+      <p class="contact-line">Julio</p>
+    </div>
+  </div>
+</section>
+
+  <footer class="footer">
+    <p class="footer-quote">"Nós somos os mortos-vivos."</p>
+    <p class="credits">
+        Site criado apenas para fins educativos. A familia The Walking Dead agradece a atenção!
+    </p>
+    <p class="credits">Projeto feito por alunos.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
